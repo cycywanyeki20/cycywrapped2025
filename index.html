@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycy's Personal Wrapped 2025</title>
+    <meta name="description" content="539 hours • 12,053 streams • Your 2025 music story">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="preload" href="scripts/app.js" as="script">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+    <!-- Reduced Motion Toggle -->
+    <button id="motion-toggle" class="motion-toggle" aria-label="Reduce motion">
+        <span class="motion-icon">⚡</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#artists" class="nav-link">Top Artists</a>
+                <a href="#tracks" class="nav-link">Top Tracks</a>
+                <a href="#duos" class="nav-link">Duo Deep Dive</a>
+                <a href="#diversity" class="nav-link">Diversity</a>
+                <a href="#personality" class="nav-link">Personality</a>
+                <a href="#games" class="nav-link">Games</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge">SPOTIFY WRAPPED</div>
+                    <h1 id="hero-title" class="hero-title">Cycy's Wrapped 2025</h1>
+                    <p class="hero-subtitle">
+                        <span class="counter" data-target="32340">0</span> minutes • 
+                        <span class="counter" data-target="12053">0</span> streams • 
+                        One unforgettable year in music
+                    </p>
+                    
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="stat-number counter" data-target="1453">0</div>
+                            <div class="stat-label">Top Artist Plays</div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <button class="share-btn" data-share-type="hero">
+                            Share Your Story
+                        </button>
+                        <a href="#overview" class="scroll-indicator">
+                            <span>Explore</span>
+                            <div class="arrow">↓</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-background"></div>
+        </section>
+
+        <!-- Overview Section -->
+        <section id="overview" class="section overview-section" aria-labelledby="overview-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="overview-title">My 2025 Overview</h2>
+                    <p class="section-subtitle">The numbers behind my year in music</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <!-- Stats will be populated by JavaScript -->
+                </div>
+                
+                <div class="radial-meter-container">
+                    <svg class="radial-meter" viewBox="0 0 100 100">
+                        <circle class="radial-bg" cx="50" cy="50" r="45"/>
+                        <circle class="radial-progress" cx="50" cy="50" r="45" 
+                                stroke-dasharray="283" stroke-dashoffset="283"/>
+                    </svg>
+                    <div class="radial-content">
+                        <div class="radial-days">22.5</div>
+                        <div class="radial-label">Days Listened</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Artists Section -->
+        <section id="artists" class="section artists-section" aria-labelledby="artists-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="artists-title">My Top Artists</h2>
+                    <p class="section-subtitle">The voices that defined your year</p>
+                </div>
+                
+                <div class="artists-strip" id="artists-strip">
+                    <!-- Artist cards will be populated by JavaScript -->
+                </div>
+                
+                <!-- Artist Modal -->
+                <div id="artist-modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+                    <div class="modal-content">
+                        <button class="modal-close" aria-label="Close">×</button>
+                        <div id="modal-content"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Tracks Section -->
+        <section id="tracks" class="section tracks-section" aria-labelledby="tracks-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="tracks-title">My Top Tracks</h2>
+                    <p class="section-subtitle">The songs I couldn't get enough of</p>
+                </div>
+                
+                <div class="tracks-list" id="tracks-list">
+                    <!-- Track items will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Duo Deep Dive Section -->
+        <section id="duos" class="section duos-section" aria-labelledby="duos-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="duos-title">Dynamic Duos</h2>
+                    <p class="section-subtitle">My favorite musical partnerships</p>
+                </div>
+                
+                <div class="duo-visual" id="duo-visual">
+                    <!-- Venn diagram will be populated by JavaScript -->
+                </div>
+                
+                <div class="duo-stats">
+                    <!-- Duo stats will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Diversity Section -->
+        <section id="diversity" class="section diversity-section" aria-labelledby="diversity-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="diversity-title">Diversity & Discovery</h2>
+                    <p class="section-subtitle">How broad and deep my taste goes</p>
+                </div>
+                
+                <div class="diversity-grid">
+                    <!-- Diversity metrics will be populated by JavaScript -->
+                </div>
+                
+                <div class="discovery-chart">
+                    <!-- Discovery chart will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Personality Section -->
+        <section id="personality" class="section personality-section" aria-labelledby="personality-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="personality-title">My Music Personality</h2>
+                    <p class="section-subtitle">What my listening says about me</p>
+                </div>
+                
+                <div class="personality-cards">
+                    <!-- Personality cards will be populated by JavaScript -->
+                </div>
+                
+                <div class="share-personality">
+                    <button class="share-btn" data-share-type="personality">
+                        Share Your Personality
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="section games-section" aria-labelledby="games-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="games-title">Play & Explore</h2>
+                    <p class="section-subtitle">Test my music knowledge</p>
+                </div>
+                
+                <div class="games-grid">
+                    <!-- Guess the Artist Game -->
+                    <div class="game-card" id="guess-artist-game">
+                        <h3>Guess the Artist</h3>
+                        <div class="game-content">
+                            <!-- Game content will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- Spin the Year Game -->
+                    <div class="game-card" id="spin-year-game">
+                        <h3>Spin the Year</h3>
+                        <div class="game-content">
+                            <!-- Game content will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- Enhanced About Section -->
+<section id="about" class="section about-section" aria-labelledby="about-title">
+    <div class="container">
+        <div class="about-header">
+            <h2 id="about-title">Behind the Music</h2>
+            <p class="section-subtitle">The tech & data behind your personalized Wrapped experience</p>
+        </div>
+        
+        <div class="about-grid">
+            <!-- Project Story -->
+            <div class="about-card story-card">
+                <div class="card-icon">🎵</div>
+                <h3>The Story</h3>
+                <p>This interactive experience transforms raw Spotify data into beautiful, personalized insights. What started as JSON files became a journey through your musical year.</p>
+                <p>All insights are generated from personal data analysis via Google Colab - no data is uploaded or stored on external servers.</p>
+            </div>
+            
+            <!-- Tech Stack -->
+            <div class="about-card tech-card">
+                <div class="card-icon">⚡</div>
+                <h3>Tech Stack</h3>
+                <div class="tech-stack-grid">
+                    <div class="tech-category">
+                        <h4>Frontend</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">REACT</span>
+                            <span class="tech-tag">TAILWIND CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h4>Backend & Analysis</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">NODE JS</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h4>Data Visualization</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Seaborn</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Data Notes -->
+            <div class="about-card data-card">
+                <div class="card-icon">📊</div>
+                <h3>Data Notes</h3>
+                <div class="data-notes">
+                    <div class="note-item">
+                        <span class="note-icon">📅</span>
+                        <div class="note-content">
+                            <strong>Date Range</strong>
+                            <p>2nd December 2024 - November 22nd 2025</p>
+                        </div>
+                    </div>
+                    <div class="note-item">
+                        <span class="note-icon">⏱️</span>
+                        <div class="note-content">
+                            <strong>Play Filtering</strong>
+                            <p>Plays shorter than 30 seconds were filtered out</p>
+                        </div>
+                    </div>
+                    <div class="note-item">
+                        <span class="note-icon">🔒</span>
+                        <div class="note-content">
+                            <strong>Privacy First</strong>
+                            <p>All processing done client-side with data provided by Spotify</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Process -->
+            <div class="about-card process-card">
+                <div class="card-icon">🔄</div>
+                <h3>The Process</h3>
+                <div class="process-steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <strong>Data Extraction</strong>
+                            <p>Raw JSON from Spotify's privacy export</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <strong>Analysis</strong>
+                            <p>Python scripts for insights & pattern detection</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <strong>Visualization</strong>
+                            <p>Interactive frontend with animated charts</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <strong>Storytelling</strong>
+                            <p>Personalized narrative from your data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CTA for Analytics Work -->
+        <div class="analytics-cta">
+            <div class="cta-content">
+                <h3>Ready to Transform Your Data?</h3>
+                <p>I create beautiful, interactive data experiences that tell compelling stories. Let's work together on your next analytics project!</p>
+                <div class="cta-buttons">
+                    <a href="mailto:cynthia@regirconsults.org" class="cta-btn primary">
+                        📧 Get in Touch
+                    </a>
+                    <a href="#hero" class="cta-btn secondary">
+                        🔄 Explore Again
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Enhanced Footer -->
+<footer class="main-footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-icon">🎵</span>
+                    <span class="logo-text">Cycy's Wrapped</span>
+                </div>
+                <p class="footer-tagline">Transforming data into musical stories</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#artists">Top Artists</a></li>
+                        <li><a href="#games">Games</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="mailto:cynthia@regirconsults.org">Email</a></li>
+                        <li><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://github.com/yourusername" target="_blank">GitHub</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#about">Data Analytics</a></li>
+                        <li><a href="#about">AI Agents</a></li>
+                        <li><a href="#about">Web Development</a></li>
+                        <li><a href="#about">Data Visualization</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-cta">
+                <div class="cta-card">
+                    <h4>Let's Build Together</h4>
+                    <p>Need custom analytics, AI agents, or data solutions?</p>
+                    <a href="mailto:cynthia@regirconsults.org" class="email-btn">
+                        📧 cynthia@regirconsults.org
+                    </a>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/cynthia-wanyeki-524a4215a/" class="social-link" title="LinkedIn">🐦</a>
+                        <a href="https://github.com/cycywanyeki20" class="social-link" title="GitHub">🐦</a>
+                        <a href="https://about-cynthia-wanyeki.vercel.app/index.html" class="social-link" title="Portfolio">🐦</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>Made with ♥ and lots of music • 2025 • Built by Cycy Wanyeki</p>
+            </div>
+            <div class="footer-credits">
+                <p>Data provided by Spotify • Processed with Python & JavaScript</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Confetti Canvas (for games) -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Scripts -->
+    <script src="data/insights.json"></script>
+    <script src="scripts/app.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/games.js"></script>
+    <script src="scripts/share.js"></script>
+</body>
+</html>

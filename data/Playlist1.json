@@ -1,0 +1,4052 @@
+{
+  "playlists": [
+    {
+      "name": "GTPS",
+      "lastModifiedDate": "2025-11-23",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "This Year - Remix",
+            "artistName": "Rotimikeys",
+            "albumName": "This Year",
+            "trackUri": "spotify:track:4ZQv2Qt7VP2Phbuh7Mzae7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Calling (Bless Me)",
+            "artistName": "Limoblaze",
+            "albumName": "Calling (Bless Me)",
+            "trackUri": "spotify:track:70phX1Md7Hertk651Q06Z2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Nafsi moja",
+            "artistName": "Timam Evans",
+            "albumName": "Ibada Kitaa",
+            "trackUri": "spotify:track:4Qab9EYX2RFsesBb5KK6hP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Omemma - Live",
+            "artistName": "Chandler Moore",
+            "albumName": "Chandler Moore: Live in Los Angeles",
+            "trackUri": "spotify:track:7IsfOkZyazuFl8CCTbOZ59"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "By My God",
+            "artistName": "Louis Pascal",
+            "albumName": "By My God",
+            "trackUri": "spotify:track:3Ewp04L9YlnZVQ1vlS4Id4"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Backbencher",
+            "artistName": "Toxic Lyrikali",
+            "albumName": "Backbencher",
+            "trackUri": "spotify:track:040zksag8ezHjbAN6aSAQY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Doja",
+            "artistName": "Central Cee",
+            "albumName": "Doja",
+            "trackUri": "spotify:track:3LtpKP5abr2qqjunvjlX5i"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Believer",
+            "artistName": "Imagine Dragons",
+            "albumName": "Evolve",
+            "trackUri": "spotify:track:0pqnGHJpmpxLKifKRmU6WP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Astronaut In The Ocean",
+            "artistName": "Masked Wolf",
+            "albumName": "Astronaut In The Ocean",
+            "trackUri": "spotify:track:6obwWXkBEYouAdP0BGthKt"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Astronaut In The Ocean - Instrumental",
+            "artistName": "Diamond Audio",
+            "albumName": "Astronaut In The Ocean",
+            "trackUri": "spotify:track:4WsHBkWU4RcxUC8UG1u2Kz"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Believer",
+            "artistName": "Imagine Dragons",
+            "albumName": "My Enemy",
+            "trackUri": "spotify:track:04ONyebJMyt11q4IBBv4pt"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "HUNTRIX TAKEDOWN (LETAL) - FULL PT-BR",
+            "artistName": "Rick Covers",
+            "albumName": "HUNTRIX TAKEDOWN (LETAL) - FULL PT-BR",
+            "trackUri": "spotify:track:6tEWasVsG5rOxNVXKDY69t"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "STAY (with Justin Bieber)",
+            "artistName": "The Kid LAROI",
+            "albumName": "STAY (with Justin Bieber)",
+            "trackUri": "spotify:track:5HCyWlXZPP0y6Gqq8TgA20"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Unity",
+            "artistName": "The Walkers",
+            "albumName": "Unity",
+            "trackUri": "spotify:track:3Os9onUOoxT6EP3kwiMRKA"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "You Raise Me Up",
+            "artistName": "Westlife",
+            "albumName": "Face To Face",
+            "trackUri": "spotify:track:5XQavlXrNHBBvlN4IJqhqW"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "What It Sounds Like",
+            "artistName": "HUNTR/X",
+            "albumName": "KPop Demon Hunters",
+            "trackUri": "spotify:track:5sBDrrtLGbV64QJnEqfjer"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Free",
+            "artistName": "Rumi",
+            "albumName": "KPop Demon Hunters",
+            "trackUri": "spotify:track:5DxDLsW6PsLz5gkwC7Mk5S"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Donjo Maber",
+            "artistName": "Iyanii",
+            "albumName": "Donjo Maber",
+            "trackUri": "spotify:track:0Qiy6PYDxjkkvB7e5KfHtk"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Takedown - Acapella",
+            "artistName": "HUNTR/X",
+            "albumName": "KPop Demon Hunters",
+            "trackUri": "spotify:track:6LEtfFsBngUUewhbl9eT0T"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Bloody Samaritan",
+            "artistName": "Ayra Starr",
+            "albumName": "19 & Dangerous",
+            "trackUri": "spotify:track:1OoPhcM78evXIxjmSzCnmf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "SEMPERO - Slowed",
+            "artistName": "QMIIR",
+            "albumName": "SEMPERO",
+            "trackUri": "spotify:track:54veCY5M8Y9k92idKlJZ44"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Wrong Places",
+            "artistName": "Joshua Baraka",
+            "albumName": "Wrong Places",
+            "trackUri": "spotify:track:5Ub2eXiU36Sn5yfCAPca5I"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-18"
+        },
+        {
+          "track": {
+            "trackName": "BLUH BLUH BLUH",
+            "artistName": "_BY.ALEXANDER",
+            "albumName": "BLUH BLUH BLUH",
+            "trackUri": "spotify:track:6vtt8JZdWcNykrwYOSzhrp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-20"
+        },
+        {
+          "track": {
+            "trackName": "Takedown",
+            "artistName": "HUNTR/X",
+            "albumName": "KPop Demon Hunters",
+            "trackUri": "spotify:track:0MHStU0muAIEMbwdnebYu2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-20"
+        },
+        {
+          "track": {
+            "trackName": "GATA NINA",
+            "artistName": "NCTS",
+            "albumName": "GATA NINA",
+            "trackUri": "spotify:track:6QjS89X9UtEfeb9e4ss3Kq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-29"
+        },
+        {
+          "track": {
+            "trackName": "FLARE!",
+            "artistName": "NCTS",
+            "albumName": "FLARE!",
+            "trackUri": "spotify:track:3M1bNHzXbSJu5zgLi8bFB7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-06"
+        },
+        {
+          "track": {
+            "trackName": "NUNCA MUDA?",
+            "artistName": "Scythermane",
+            "albumName": "NUNCA MUDA?",
+            "trackUri": "spotify:track:5EIjpM1B1VsLoKvv2iwd0P"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-08"
+        },
+        {
+          "track": {
+            "trackName": "white",
+            "artistName": "NCTS",
+            "albumName": "white",
+            "trackUri": "spotify:track:6wQ0OyHkDddbGCbiZTIJgS"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-08"
+        },
+        {
+          "track": {
+            "trackName": "MONTAGEM MORTALS",
+            "artistName": "NCTS",
+            "albumName": "MONTAGEM MORTALS",
+            "trackUri": "spotify:track:1FeCE3IrSyuuECHqXgf6es"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-10"
+        },
+        {
+          "track": {
+            "trackName": "CLIMA LINDO - SLOWED",
+            "artistName": "GXMZ",
+            "albumName": "CLIMA LINDO",
+            "trackUri": "spotify:track:5ymkm3U65CzrLbij6eerzp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-22"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Reels",
+      "lastModifiedDate": "2025-11-10",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Tattoo",
+            "artistName": "Loreen",
+            "albumName": "Tattoo",
+            "trackUri": "spotify:track:1DmW5Ep6ywYwxc2HMT5BG6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-21"
+        },
+        {
+          "track": {
+            "trackName": "Magical Fantasy",
+            "artistName": "Dmitriy Sevostyanov",
+            "albumName": "Magical Fantasy",
+            "trackUri": "spotify:track:7HJv3cUOGwU1I2EDWYUCdS"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-21"
+        },
+        {
+          "track": {
+            "trackName": "Inferno (Slowed + Reverb)",
+            "artistName": "Emerel Gray",
+            "albumName": "Inferno",
+            "trackUri": "spotify:track:2pknDlrlDV72wvvUhfBX8f"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Cyberphonk",
+            "artistName": "Infraction",
+            "albumName": "Cyberphonk",
+            "trackUri": "spotify:track:7ormFXT5eI6gz6jQfpyiEK"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Hurt",
+            "artistName": "Emerel Gray",
+            "albumName": "Hurt",
+            "trackUri": "spotify:track:4cTCS2XRHDCVsA4AHRTrPq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "close - slowed",
+            "artistName": "NCTS",
+            "albumName": "close",
+            "trackUri": "spotify:track:0VUwPvMdNkMyQ06ZPFmxA2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Echoes Of The Terrifier",
+            "artistName": "Emerel Gray",
+            "albumName": "Echoes Of The Terrifier",
+            "trackUri": "spotify:track:3ofqwMKcoQFtbQx6j12Vbg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Tio",
+            "artistName": "Infraction",
+            "albumName": "Tio",
+            "trackUri": "spotify:track:4p7xjuMaZoBoWRy6Qt36tk"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "ABUSE - SPED UP",
+            "artistName": "Eternxlkz",
+            "albumName": "ABUSE",
+            "trackUri": "spotify:track:5EeWWoRQLVuRDg2Q6fua7x"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Save Me - Breakcore, Distorted",
+            "artistName": "Infraction",
+            "albumName": "Save Me",
+            "trackUri": "spotify:track:3p9gy0C0MkZTAmbu7y4INO"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "ABUSE",
+            "artistName": "Eternxlkz",
+            "albumName": "ABUSE",
+            "trackUri": "spotify:track:50R12riavFSTD0SciBgykq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "LIGADO",
+            "artistName": "FUNKBRO",
+            "albumName": "LIGADO",
+            "trackUri": "spotify:track:37wr7RKIigMYfQdAeh5sPN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Like a Doll (Dark Pop)",
+            "artistName": "mini mielk",
+            "albumName": "Like a Doll",
+            "trackUri": "spotify:track:13GfXdKxKMcFMFKaygk5Ks"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Same Disease",
+            "artistName": "Infraction",
+            "albumName": "Same Disease",
+            "trackUri": "spotify:track:6dYLFbAjQTZc9nb57nAzM4"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Kick Me",
+            "artistName": "Infraction",
+            "albumName": "Kick Me",
+            "trackUri": "spotify:track:3js8YdhhQZPZcLh6KNehNq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "LEGENDARY BRAZIL",
+            "artistName": "SHPACKYOU$",
+            "albumName": "LEGENDARY BRAZIL",
+            "trackUri": "spotify:track:4BrhES8b0Xz1TfJqqlVvI6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Almost Evil",
+            "artistName": "Infraction",
+            "albumName": "Almost Evil",
+            "trackUri": "spotify:track:0SUAICuuJQKoNwWM31Lx2T"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-28"
+        },
+        {
+          "track": {
+            "trackName": "LYULI FUNK - SPED UP",
+            "artistName": "SHIPU",
+            "albumName": "LYULI FUNK",
+            "trackUri": "spotify:track:7IkDypIUjpQ1MtTK6mic30"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-30"
+        },
+        {
+          "track": {
+            "trackName": "MONTAGEM VOIS - Sped Up",
+            "artistName": "fatit",
+            "albumName": "MONTAGEM VOIS",
+            "trackUri": "spotify:track:4gXhZv8yamu09fxil9Ft9R"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-30"
+        },
+        {
+          "track": {
+            "trackName": "Dawn of Faith",
+            "artistName": "Eternal Eclipse",
+            "albumName": "Forgotten Odes",
+            "trackUri": "spotify:track:2N8pjeNjFT8Fw58e5z2LDf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Virtual Reality",
+            "artistName": "Infraction",
+            "albumName": "Virtual Reality",
+            "trackUri": "spotify:track:7Jye3dyNCdO27wms3uo0B7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Place To Hide",
+            "artistName": "Infraction",
+            "albumName": "Place To Hide",
+            "trackUri": "spotify:track:4icRI6iny3ZFAYm3iayB7e"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Burra",
+            "artistName": "Karetus",
+            "albumName": "Burra",
+            "trackUri": "spotify:track:167Zz3uiJymHzYkec16oXo"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        },
+        {
+          "track": {
+            "trackName": "Laurinda",
+            "artistName": "Karetus",
+            "albumName": "Laurinda",
+            "trackUri": "spotify:track:3drskGBsZCSm5r2t16a29G"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        },
+        {
+          "track": {
+            "trackName": "Run For Your Life",
+            "artistName": "Emerel Gray",
+            "albumName": "Run For Your Life",
+            "trackUri": "spotify:track:3DsTMmbYjGzFU4eCkmwyKV"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-09"
+        },
+        {
+          "track": {
+            "trackName": "COLLIDE",
+            "artistName": "SHIPU",
+            "albumName": "COLLIDE",
+            "trackUri": "spotify:track:3wVxm0iWqsDCopAvJHzXsX"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "ANGEL",
+            "artistName": "SHIPU",
+            "albumName": "ANGEL",
+            "trackUri": "spotify:track:60zxtgpqLLD770r6D2htZt"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "INFERNO",
+            "artistName": "SHIPU",
+            "albumName": "INFERNO",
+            "trackUri": "spotify:track:72bNl3lSY2LNNMmpja1gU5"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "ARCANE",
+            "artistName": "SHIPU",
+            "albumName": "ARCANE",
+            "trackUri": "spotify:track:3KN65arXtEgvdufKXBid1H"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "Wicked and Bad",
+            "artistName": "Emerel Gray",
+            "albumName": "Wicked and Bad",
+            "trackUri": "spotify:track:2B3aq2rqyhZu3qTagYHtEb"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "ETERNAL ULTRAFUNK!",
+            "artistName": "HIMXN",
+            "albumName": "SLAVA FUNK WORLDWIDE",
+            "trackUri": "spotify:track:20ssn132jcAv7cMHsTFbJY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-21"
+        },
+        {
+          "track": {
+            "trackName": "Raw",
+            "artistName": "Wacotron",
+            "albumName": "Raw",
+            "trackUri": "spotify:track:24Bgkk9Iw4Ubwx38vZsAVC"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-04-11"
+        },
+        {
+          "track": {
+            "trackName": "Narcos",
+            "artistName": "Kenny Muney",
+            "albumName": "Muney Talk",
+            "trackUri": "spotify:track:285y6cyO4HPEQCKUIlUeKI"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-04-11"
+        },
+        {
+          "track": {
+            "trackName": "F My BM",
+            "artistName": "Moneybagg Yo",
+            "albumName": "Hard To Love",
+            "trackUri": "spotify:track:4ZXJVpAW39Qc1a0wCDoMx8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-04-11"
+        },
+        {
+          "track": {
+            "trackName": "Uh Huh Uh Huh Uh Huh",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:7g1JEGJi00LftYXUOGG0a2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-04-11"
+        },
+        {
+          "track": {
+            "trackName": "Gas Pedal - Remix",
+            "artistName": "Sage The Gemini",
+            "albumName": "Remember Me",
+            "trackUri": "spotify:track:0YlmsOyEK9GL5In154LkID"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-06-21"
+        },
+        {
+          "track": {
+            "trackName": "In n Out (feat. City Girls)",
+            "artistName": "Latto",
+            "albumName": "Queen of Da Souf",
+            "trackUri": "spotify:track:0OHjjudOY8MZ5AxfrzYJMH"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-06-21"
+        },
+        {
+          "track": {
+            "trackName": "She Will",
+            "artistName": "Lil Wayne",
+            "albumName": "Tha Carter IV",
+            "trackUri": "spotify:track:78O33U6jbQtNiNfbkZudpd"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-08-19"
+        },
+        {
+          "track": {
+            "trackName": "BOLOGO FUNK!",
+            "artistName": "wharoxmane",
+            "albumName": "SLAVA FUNK WORLDWIDE",
+            "trackUri": "spotify:track:0IQ5vlc9El6Y2Mtu1mIAM6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-08-20"
+        },
+        {
+          "track": {
+            "trackName": "King Jesus",
+            "artistName": "KB",
+            "albumName": "His Glory Alone II",
+            "trackUri": "spotify:track:1o6Rm46dLxydQtmOw233jX"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-08-22"
+        },
+        {
+          "track": {
+            "trackName": "Phonky Dreams",
+            "artistName": "SHIPU",
+            "albumName": "Phonky Dreams",
+            "trackUri": "spotify:track:3MjYIrwKQCxXLtJzdfC26F"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-08-30"
+        },
+        {
+          "track": {
+            "trackName": "GATA NINA",
+            "artistName": "NCTS",
+            "albumName": "GATA NINA",
+            "trackUri": "spotify:track:6QjS89X9UtEfeb9e4ss3Kq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-05"
+        },
+        {
+          "track": {
+            "trackName": "FLARE!",
+            "artistName": "NCTS",
+            "albumName": "FLARE!",
+            "trackUri": "spotify:track:3M1bNHzXbSJu5zgLi8bFB7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Shot Callin",
+            "artistName": "YoungBoy Never Broke Again",
+            "albumName": "Shot Callin",
+            "trackUri": "spotify:track:4rFqRV4UCQubpw348acBq3"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-10-15"
+        },
+        {
+          "track": {
+            "trackName": "How It’s Done",
+            "artistName": "HUNTR/X",
+            "albumName": "KPop Demon Hunters",
+            "trackUri": "spotify:track:3RXUgPNIbUgFxsDWuBQEt6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-04"
+        },
+        {
+          "track": {
+            "trackName": "life force",
+            "artistName": "ptasinski",
+            "albumName": "freedom from self",
+            "trackUri": "spotify:track:7qvDmYmPjrIosceqmSriCa"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-06"
+        },
+        {
+          "track": {
+            "trackName": "Devil in Disguise",
+            "artistName": "Marino",
+            "albumName": "Devil in Disguise",
+            "trackUri": "spotify:track:3MKhTroJs5GF9H7LqN9fiw"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-06"
+        },
+        {
+          "track": {
+            "trackName": "NUNCA MUDA?",
+            "artistName": "Scythermane",
+            "albumName": "NUNCA MUDA?",
+            "trackUri": "spotify:track:5EIjpM1B1VsLoKvv2iwd0P"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-08"
+        },
+        {
+          "track": {
+            "trackName": "Rookie Of The Year",
+            "artistName": "Moneybagg Yo",
+            "albumName": "Rookie Of The Year",
+            "trackUri": "spotify:track:7aVjnFsARHuTBZzkR6rYOR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-08"
+        },
+        {
+          "track": {
+            "trackName": "white",
+            "artistName": "NCTS",
+            "albumName": "white",
+            "trackUri": "spotify:track:6wQ0OyHkDddbGCbiZTIJgS"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-08"
+        },
+        {
+          "track": {
+            "trackName": "MONTAGEM MORTALS",
+            "artistName": "NCTS",
+            "albumName": "MONTAGEM MORTALS",
+            "trackUri": "spotify:track:1FeCE3IrSyuuECHqXgf6es"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-10"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "ML",
+      "lastModifiedDate": "2024-01-24",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Ocean",
+            "artistName": "AIArt Startup",
+            "albumName": "Ocean",
+            "trackUri": "spotify:track:2oDLgrdHkNnq8Rqzz70LVl"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-24"
+        },
+        {
+          "track": {
+            "trackName": "Alpha",
+            "artistName": "AIArt Startup",
+            "albumName": "Alpha",
+            "trackUri": "spotify:track:41s4S6KQleAarWvv9m3tQF"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-24"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Epic",
+      "lastModifiedDate": "2025-11-06",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Guardians At the Gate",
+            "artistName": "Kevin Rix",
+            "albumName": "Chronicles",
+            "trackUri": "spotify:track:4MUN6PQPplQDajjx7NCcdr"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-07"
+        },
+        {
+          "track": {
+            "trackName": "Heart of Courage",
+            "artistName": "London Music Works",
+            "albumName": "Epic Themes",
+            "trackUri": "spotify:track:4yhf8ZB7I5HQuH7Le7w4cw"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-07"
+        },
+        {
+          "track": {
+            "trackName": "Main Title",
+            "artistName": "Ramin Djawadi",
+            "albumName": "Game of Thrones: Season 6 (Music from the HBO® Series)",
+            "trackUri": "spotify:track:5t5m1lX199oLwrA2MkQERn"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-08"
+        },
+        {
+          "track": {
+            "trackName": "Epic Happy Inspiring Orchestral",
+            "artistName": "Carlos Estella",
+            "albumName": "Epic Heroic Orchestral",
+            "trackUri": "spotify:track:5oqO8gP9Su4EL1W4Sus4C4"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-12-14"
+        },
+        {
+          "track": {
+            "trackName": "Epic Inspiring Cinematic",
+            "artistName": "Carlos Estella",
+            "albumName": "Carlos Estella, Vol. 5",
+            "trackUri": "spotify:track:7dOKSvXxHnojE3QS96LLdc"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-12-14"
+        },
+        {
+          "track": {
+            "trackName": "Akkadian Empire",
+            "artistName": "Audiomachine",
+            "albumName": "Chronicles",
+            "trackUri": "spotify:track:7rzvcyHkSU7v9rwM2z0cIF"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-08"
+        },
+        {
+          "track": {
+            "trackName": "Requiem for a Tower",
+            "artistName": "Clint Mansell",
+            "albumName": "Epic Themes",
+            "trackUri": "spotify:track:4QVxZF4x31Jg5E4YlSpcFx"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-08"
+        },
+        {
+          "track": {
+            "trackName": "Garador's Flight",
+            "artistName": "Jo Blankenburg",
+            "albumName": "Elysium",
+            "trackUri": "spotify:track:0qpmIPWHjZLqgov5wzdESA"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-24"
+        },
+        {
+          "track": {
+            "trackName": "ERA!",
+            "artistName": "ANDROMEDA",
+            "albumName": "ERA!",
+            "trackUri": "spotify:track:0HHH0tNPzZM5JSETD8e5sH"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-24"
+        },
+        {
+          "track": {
+            "trackName": "Echoes Of The Terrifier",
+            "artistName": "Emerel Gray",
+            "albumName": "Echoes Of The Terrifier",
+            "trackUri": "spotify:track:3ofqwMKcoQFtbQx6j12Vbg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Inferno (Slowed + Reverb)",
+            "artistName": "Emerel Gray",
+            "albumName": "Inferno",
+            "trackUri": "spotify:track:2pknDlrlDV72wvvUhfBX8f"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Same Disease",
+            "artistName": "Infraction",
+            "albumName": "Same Disease",
+            "trackUri": "spotify:track:6dYLFbAjQTZc9nb57nAzM4"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Cyberphonk",
+            "artistName": "Infraction",
+            "albumName": "Cyberphonk",
+            "trackUri": "spotify:track:7ormFXT5eI6gz6jQfpyiEK"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Hurt",
+            "artistName": "Emerel Gray",
+            "albumName": "Hurt",
+            "trackUri": "spotify:track:4cTCS2XRHDCVsA4AHRTrPq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "close - slowed",
+            "artistName": "NCTS",
+            "albumName": "close",
+            "trackUri": "spotify:track:0VUwPvMdNkMyQ06ZPFmxA2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-25"
+        },
+        {
+          "track": {
+            "trackName": "Tio",
+            "artistName": "Infraction",
+            "albumName": "Tio",
+            "trackUri": "spotify:track:4p7xjuMaZoBoWRy6Qt36tk"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "ABUSE - SPED UP",
+            "artistName": "Eternxlkz",
+            "albumName": "ABUSE",
+            "trackUri": "spotify:track:5EeWWoRQLVuRDg2Q6fua7x"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Save Me - Breakcore, Distorted",
+            "artistName": "Infraction",
+            "albumName": "Save Me",
+            "trackUri": "spotify:track:3p9gy0C0MkZTAmbu7y4INO"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "ABUSE",
+            "artistName": "Eternxlkz",
+            "albumName": "ABUSE",
+            "trackUri": "spotify:track:50R12riavFSTD0SciBgykq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "LIGADO",
+            "artistName": "FUNKBRO",
+            "albumName": "LIGADO",
+            "trackUri": "spotify:track:37wr7RKIigMYfQdAeh5sPN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "LEGENDARY BRAZIL",
+            "artistName": "SHPACKYOU$",
+            "albumName": "LEGENDARY BRAZIL",
+            "trackUri": "spotify:track:4BrhES8b0Xz1TfJqqlVvI6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Almost Evil",
+            "artistName": "Infraction",
+            "albumName": "Almost Evil",
+            "trackUri": "spotify:track:0SUAICuuJQKoNwWM31Lx2T"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-28"
+        },
+        {
+          "track": {
+            "trackName": "LYULI FUNK - SPED UP",
+            "artistName": "SHIPU",
+            "albumName": "LYULI FUNK",
+            "trackUri": "spotify:track:7IkDypIUjpQ1MtTK6mic30"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-30"
+        },
+        {
+          "track": {
+            "trackName": "MONTAGEM VOIS - Sped Up",
+            "artistName": "fatit",
+            "albumName": "MONTAGEM VOIS",
+            "trackUri": "spotify:track:4gXhZv8yamu09fxil9Ft9R"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-30"
+        },
+        {
+          "track": {
+            "trackName": "Dawn of Faith",
+            "artistName": "Eternal Eclipse",
+            "albumName": "Forgotten Odes",
+            "trackUri": "spotify:track:2N8pjeNjFT8Fw58e5z2LDf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Place To Hide",
+            "artistName": "Infraction",
+            "albumName": "Place To Hide",
+            "trackUri": "spotify:track:4icRI6iny3ZFAYm3iayB7e"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Burra",
+            "artistName": "Karetus",
+            "albumName": "Burra",
+            "trackUri": "spotify:track:167Zz3uiJymHzYkec16oXo"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        },
+        {
+          "track": {
+            "trackName": "Laurinda",
+            "artistName": "Karetus",
+            "albumName": "Laurinda",
+            "trackUri": "spotify:track:3drskGBsZCSm5r2t16a29G"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        },
+        {
+          "track": {
+            "trackName": "Run For Your Life",
+            "artistName": "Emerel Gray",
+            "albumName": "Run For Your Life",
+            "trackUri": "spotify:track:3DsTMmbYjGzFU4eCkmwyKV"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-09"
+        },
+        {
+          "track": {
+            "trackName": "COLLIDE",
+            "artistName": "SHIPU",
+            "albumName": "COLLIDE",
+            "trackUri": "spotify:track:3wVxm0iWqsDCopAvJHzXsX"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-03-14"
+        },
+        {
+          "track": {
+            "trackName": "Devil in Disguise",
+            "artistName": "Marino",
+            "albumName": "Devil in Disguise",
+            "trackUri": "spotify:track:3MKhTroJs5GF9H7LqN9fiw"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-11-06"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "AFW",
+      "lastModifiedDate": "2023-10-25",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "African Sunrise",
+            "artistName": "Florian Bur",
+            "albumName": "I'm A Dreamer",
+            "trackUri": "spotify:track:0hCFLt3DzXhtkI4C3NMZr9"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-25"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Whine",
+      "lastModifiedDate": "2023-10-17",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Passion Whine",
+            "artistName": "Farruko",
+            "albumName": "Carbon Fiber Hits",
+            "trackUri": "spotify:track:4Sy3mkfSYMSxyYAz6Bhq13"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-15"
+        },
+        {
+          "track": {
+            "trackName": "She Doesn't Mind",
+            "artistName": "Sean Paul",
+            "albumName": "Tomahawk Technique",
+            "trackUri": "spotify:track:4odiyU3myG29Ld0wurMfE8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-15"
+        },
+        {
+          "track": {
+            "trackName": "Whine Up - Remix",
+            "artistName": "Verdun Remix",
+            "albumName": "Collection 02",
+            "trackUri": "spotify:track:3N1v3pl4YFxwGbHpNHNXqN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-17"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Hfashioonnnn",
+      "lastModifiedDate": "2025-02-02",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Sky Walker (feat. Travis Scott)",
+            "artistName": "Miguel",
+            "albumName": "War & Leisure",
+            "trackUri": "spotify:track:5WoaF1B5XIEnWfmb5NZikf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-11"
+        },
+        {
+          "track": {
+            "trackName": "Mingi",
+            "artistName": "Mim Suleiman",
+            "albumName": "Tungi",
+            "trackUri": "spotify:track:4GGbfzseTn7rzm14WzHWLJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-11"
+        },
+        {
+          "track": {
+            "trackName": "Pow Wow",
+            "artistName": "Teacher Georcelle",
+            "albumName": "Pow Wow",
+            "trackUri": "spotify:track:7Ay5dDkN3tPRMffuNQwNcM"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-13"
+        },
+        {
+          "track": {
+            "trackName": "RATATA",
+            "artistName": "Victoria",
+            "albumName": "RATATA",
+            "trackUri": "spotify:track:4HzAtulFJBpDKRuJ6qGT1H"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-12-22"
+        },
+        {
+          "track": {
+            "trackName": "Dawn of Faith",
+            "artistName": "Eternal Eclipse",
+            "albumName": "Forgotten Odes",
+            "trackUri": "spotify:track:2N8pjeNjFT8Fw58e5z2LDf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Virtual Reality",
+            "artistName": "Infraction",
+            "albumName": "Virtual Reality",
+            "trackUri": "spotify:track:7Jye3dyNCdO27wms3uo0B7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Almost Evil",
+            "artistName": "Infraction",
+            "albumName": "Almost Evil",
+            "trackUri": "spotify:track:0SUAICuuJQKoNwWM31Lx2T"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        },
+        {
+          "track": {
+            "trackName": "Burra",
+            "artistName": "Karetus",
+            "albumName": "Burra",
+            "trackUri": "spotify:track:167Zz3uiJymHzYkec16oXo"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        },
+        {
+          "track": {
+            "trackName": "Laurinda",
+            "artistName": "Karetus",
+            "albumName": "Laurinda",
+            "trackUri": "spotify:track:3drskGBsZCSm5r2t16a29G"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-02-02"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Country",
+      "lastModifiedDate": "2023-09-26",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Here You Come Again",
+            "artistName": "Dolly Parton",
+            "albumName": "Here You Come Again",
+            "trackUri": "spotify:track:6H7nDglS6xWpRidbhMwI2L"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-09-26"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Pageant",
+      "lastModifiedDate": "2023-11-12",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "The Colors Of Siam (Party Version)",
+            "artistName": "DODGE Mukapol Chantarawong",
+            "albumName": "Miss Universe 2018 - Theme Song",
+            "trackUri": "spotify:track:6Owxdc3zjhY5an413ylB9N"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "The Colors Of Siam (Main Theme Version)",
+            "artistName": "DODGE Mukapol Chantarawong",
+            "albumName": "Miss Universe 2018 - Theme Song",
+            "trackUri": "spotify:track:5F4V8VfVCxBxdaGdUQiTv1"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "R.Y.F",
+            "artistName": "Catriona Gray",
+            "albumName": "R.Y.F",
+            "trackUri": "spotify:track:7detHOknw5QZPLlaaz48R7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-28"
+        },
+        {
+          "track": {
+            "trackName": "The Colors Of Siam (Party Version)",
+            "artistName": "DODGE Mukapol Chantarawong",
+            "albumName": "Miss Universe 2018 - Theme Song",
+            "trackUri": "spotify:track:6Owxdc3zjhY5an413ylB9N"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-29"
+        },
+        {
+          "track": {
+            "trackName": "The Colors Of Siam (Main Theme Version)",
+            "artistName": "DODGE Mukapol Chantarawong",
+            "albumName": "Miss Universe 2018 - Theme Song",
+            "trackUri": "spotify:track:5F4V8VfVCxBxdaGdUQiTv1"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-29"
+        },
+        {
+          "track": {
+            "trackName": "First Walk Theme",
+            "artistName": "Miss Universe Official",
+            "albumName": "Miss Universe Theme Songs",
+            "trackUri": "spotify:track:03bsRwNy8pph8OBNuuwZPE"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-09-23"
+        },
+        {
+          "track": {
+            "trackName": "Main Theme",
+            "artistName": "Miss Universe Official",
+            "albumName": "Miss Universe Theme Songs",
+            "trackUri": "spotify:track:4y0tLzpH3pxbiQ9OXl7Q5L"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-09"
+        },
+        {
+          "track": {
+            "trackName": "Chillout Theme",
+            "artistName": "Miss Universe Official",
+            "albumName": "Miss Universe Theme Songs",
+            "trackUri": "spotify:track:1VHxKp8pSHlhOtqvCbzFgQ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-16"
+        },
+        {
+          "track": {
+            "trackName": "World in Your Hands",
+            "artistName": "Melodality",
+            "albumName": "Inspirational Background Music for Videos",
+            "trackUri": "spotify:track:0AbWgRpuqB5cu89LUdFrl9"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-17"
+        },
+        {
+          "track": {
+            "trackName": "The Awards Fanfare",
+            "artistName": "MoodMode",
+            "albumName": "Award Ceremony",
+            "trackUri": "spotify:track:4dEh6w0g780vPBlarOIaxv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-17"
+        },
+        {
+          "track": {
+            "trackName": "One Step Closer",
+            "artistName": "Jeick Abrego",
+            "albumName": "Loveless",
+            "trackUri": "spotify:track:5ScUSb756eIJ1XcVPRJ744"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-17"
+        },
+        {
+          "track": {
+            "trackName": "Graduation March",
+            "artistName": "Holiday Celebration Troupe",
+            "albumName": "Here Comes the Bride: The Complete Wedding Collection",
+            "trackUri": "spotify:track:1uaFfBstndFSw4vntlb1k7"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-18"
+        },
+        {
+          "track": {
+            "trackName": "River Flows In You",
+            "artistName": "Yiruma",
+            "albumName": "SOLO",
+            "trackUri": "spotify:track:3IEl5LLYsvTEQmnxMaxBQa"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-18"
+        },
+        {
+          "track": {
+            "trackName": "Bola Rebola - BearCat Remix",
+            "artistName": "Tropkillaz",
+            "albumName": "Bola Rebola",
+            "trackUri": "spotify:track:1h2cx9zPRPQD2JAE0VtNqt"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-18"
+        },
+        {
+          "track": {
+            "trackName": "The Rising",
+            "artistName": "Aakash Gandhi",
+            "albumName": "The Rising",
+            "trackUri": "spotify:track:0XTiynWNNYMENa7586rgbW"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-24"
+        },
+        {
+          "track": {
+            "trackName": "Hope",
+            "artistName": "Roman P",
+            "albumName": "Hope (Original Motion Picture Soundtrack)",
+            "trackUri": "spotify:track:7uCukvrVfajFQ12HDOipDs"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-10-24"
+        },
+        {
+          "track": {
+            "trackName": "Race Day",
+            "artistName": "Formula E",
+            "albumName": "Change. Accelerated.",
+            "trackUri": "spotify:track:7K83aDSRZydRxn1GDYFHmL"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-05"
+        },
+        {
+          "track": {
+            "trackName": "Valkyries of Valhalla",
+            "artistName": "Dragon Tamer",
+            "albumName": "The Last Great Feat",
+            "trackUri": "spotify:track:6Tx7xIZtlAuSqV3n6YkC9f"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-12"
+        },
+        {
+          "track": {
+            "trackName": "The Proving Grounds",
+            "artistName": "Dragon Tamer",
+            "albumName": "Oathsworne",
+            "trackUri": "spotify:track:2PPzRiLsOEBSdqmmbVFVBJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-12"
+        },
+        {
+          "track": {
+            "trackName": "Plains of Illeyneth",
+            "artistName": "Dragon Tamer",
+            "albumName": "Ultima",
+            "trackUri": "spotify:track:4ngrkX5FBRgnklBKDG7aqr"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-12"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Halsey",
+      "lastModifiedDate": "2023-04-29",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "New Americana",
+            "artistName": "Halsey",
+            "albumName": "BADLANDS",
+            "trackUri": "spotify:track:6Xs7OKt6i0Ddq8B4M5Dgvr"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-29"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Doja",
+      "lastModifiedDate": "2025-04-11",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Naked",
+            "artistName": "Doja Cat",
+            "albumName": "Planet Her",
+            "trackUri": "spotify:track:0CsR9Y9SnC6ZWmekmVqSHz"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        },
+        {
+          "track": {
+            "trackName": "Imagine",
+            "artistName": "Doja Cat",
+            "albumName": "Planet Her",
+            "trackUri": "spotify:track:5CC5krEgwJXuoA0F9scOFg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        },
+        {
+          "track": {
+            "trackName": "Won't Bite (feat. Smino)",
+            "artistName": "Doja Cat",
+            "albumName": "Hot Pink",
+            "trackUri": "spotify:track:7k51pIqTGEHHZOnpI11Qq2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        },
+        {
+          "track": {
+            "trackName": "Eat Or Get Ate Intro",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:2bNHqWRw8I5BA77Uor4N7g"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Three Months",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:0KVBVGEaRxxP2oBDUTvijI"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "From The Bottom",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:3Y4BX2a1O42SoHIapavTcn"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Veterans",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:18zTlnXYdH99IOX6vcGzWQ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Big Juice",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:2VeAlY9vgQxAsSe1G9Okip"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Clusters",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:3P6JLkwscdnmESW15ueIfB"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        },
+        {
+          "track": {
+            "trackName": "Starter",
+            "artistName": "Big Moochie Grape",
+            "albumName": "Eat Or Get Ate",
+            "trackUri": "spotify:track:3NDvJBVeWJleutQlFtkuGm"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-10-05"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Bia",
+      "lastModifiedDate": "2023-04-28",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "WHOLE LOTTA MONEY (feat. Nicki Minaj) - Remix",
+            "artistName": "BIA",
+            "albumName": "WHOLE LOTTA MONEY (feat. Nicki Minaj)",
+            "trackUri": "spotify:track:67G6iaOw8DZqp1z8STR89R"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Whip It",
+            "artistName": "BIA",
+            "albumName": "Whip It",
+            "trackUri": "spotify:track:1JWGPqQK0xxoiYG24S5Eo2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "BESITO (feat. G Herbo)",
+            "artistName": "BIA",
+            "albumName": "FOR CERTAIN",
+            "trackUri": "spotify:track:1JTJws1FmfNRrF90bns0TT"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Bamba (feat. Aitch & BIA)",
+            "artistName": "Luciano",
+            "albumName": "Bamba (feat. Aitch & BIA)",
+            "trackUri": "spotify:track:7nFJSfGvvV0WjatTZN6QYi"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Super Freaky Girl (with JT & BIA feat. Katie Got Bandz, Akbar V & Maliibu Mitch) - Queen Mix",
+            "artistName": "Nicki Minaj",
+            "albumName": "Super Freaky Girl",
+            "trackUri": "spotify:track:4dFKEyGrwmIimMqwYleFOR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "BIA BIA (feat. Lil Jon)",
+            "artistName": "BIA",
+            "albumName": "FOR CERTAIN",
+            "trackUri": "spotify:track:23xteU6IlMeNxJ2sYcjHlR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "One Minute Warning",
+            "artistName": "BIA",
+            "albumName": "One Minute Warning",
+            "trackUri": "spotify:track:0IVrI7SYvqq18xYu1N2GiD"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "CAN'T TOUCH THIS",
+            "artistName": "BIA",
+            "albumName": "FOR CERTAIN",
+            "trackUri": "spotify:track:1LJYn86ysceH708AIkw0VZ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Big boss vette",
+      "lastModifiedDate": "2023-04-26",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Make Em Mad (Radio Edit)",
+            "artistName": "Big Boss Vette",
+            "albumName": "Make Em Mad (Radio Edit)",
+            "trackUri": "spotify:track:4RFpvQnTBEeJEbijYKRkH8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "No Fakin",
+            "artistName": "Big Boss Vette",
+            "albumName": "No Fakin",
+            "trackUri": "spotify:track:084M7VXzn439MJjLy98LaY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Problem",
+            "artistName": "Big Boss Vette",
+            "albumName": "Problem",
+            "trackUri": "spotify:track:7LFN9ERrNzpsVg5BYcJCqt"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "ABOW",
+            "artistName": "Kash Doll",
+            "albumName": "ABOW",
+            "trackUri": "spotify:track:5KEpflyct0AqX7H7GVlQVj"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "RBT",
+            "artistName": "Jucee Froot",
+            "albumName": "Down In The Valley (Mixtape)",
+            "trackUri": "spotify:track:6pK0FMFD0Q0GtsiZ5laA8W"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "3AM Freestyle",
+            "artistName": "Big Boss Vette",
+            "albumName": "3AM Freestyle",
+            "trackUri": "spotify:track:2zSeJjqIBEE7E88H0qifjv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-26"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Tay money",
+      "lastModifiedDate": "2023-04-27",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Hello",
+            "artistName": "Tay Money",
+            "albumName": "Hello",
+            "trackUri": "spotify:track:2Ib5LOrfWLHrME2dYtMDxp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Left Cheek, Right Cheek (feat. YNW Melly)",
+            "artistName": "Tay Money",
+            "albumName": "Hurricane Tay",
+            "trackUri": "spotify:track:01386xKk5oFmrrbKNNKNsg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-27"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Monaleo",
+      "lastModifiedDate": "2023-04-25",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Beating Down Yo Block",
+            "artistName": "Monaleo",
+            "albumName": "Beating Down Yo Block",
+            "trackUri": "spotify:track:5V2p1V1ZaCJPjpcN2Nf5h2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Sia",
+      "lastModifiedDate": "2023-04-25",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "No New Friends (feat. Sia, Diplo, and Labrinth)",
+            "artistName": "Sia",
+            "albumName": "LABRINTH, SIA & DIPLO PRESENT... LSD",
+            "trackUri": "spotify:track:6Dma0t0hOe6Bd6u5YRKF3n"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Retro",
+      "lastModifiedDate": "2023-11-11",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Cutthroat",
+            "artistName": "Imagine Dragons",
+            "albumName": "Mercury - Acts 1 & 2",
+            "trackUri": "spotify:track:5KXp9E22MHunsS4W4PNBUf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Fed Up",
+            "artistName": "Ghostemane",
+            "albumName": "ANTI-ICON",
+            "trackUri": "spotify:track:0BV0AYGLVlu2SdjN3J9twp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-14"
+        },
+        {
+          "track": {
+            "trackName": "HDMI",
+            "artistName": "BONES",
+            "albumName": "Rotten",
+            "trackUri": "spotify:track:7I4ibsZgwuf46g0xHuTC8s"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-14"
+        },
+        {
+          "track": {
+            "trackName": ".223",
+            "artistName": "BONES",
+            "albumName": "FromBeyondTheGrave",
+            "trackUri": "spotify:track:21YEPA3Vs1rxgxwPkF3B8M"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-14"
+        },
+        {
+          "track": {
+            "trackName": "Mercury: Retrograde",
+            "artistName": "Ghostemane",
+            "albumName": "Hexada",
+            "trackUri": "spotify:track:0UKzG4fJ1LXf6DInew5vcV"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "Leedle Leedle Lee",
+            "artistName": "TrippyThaKid",
+            "albumName": "Leedle Leedle Lee",
+            "trackUri": "spotify:track:7FrXf42kT31AxdrgdQVPIn"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "Flesh",
+            "artistName": "Ghostemane",
+            "albumName": "N / O / I / S / E",
+            "trackUri": "spotify:track:1Ae2QJGUPtnCzdA4XYn1NF"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "Squeeze",
+            "artistName": "Ghostemane",
+            "albumName": "Hexada",
+            "trackUri": "spotify:track:4ipF5IU2iu6np2qltPs1Sl"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "Hotel",
+            "artistName": "XANAKIN SKYWOK",
+            "albumName": "Hotel",
+            "trackUri": "spotify:track:3SK6M39Gbwp9Zpg1aEuDOO"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-07-27"
+        },
+        {
+          "track": {
+            "trackName": "Do You Believe in God?",
+            "artistName": "$uicideboy$",
+            "albumName": "Grey Sheep II",
+            "trackUri": "spotify:track:1hSBVYwG0UPeou0ORftrxm"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-11"
+        },
+        {
+          "track": {
+            "trackName": "LED",
+            "artistName": "OmenXIII",
+            "albumName": "Corrupted",
+            "trackUri": "spotify:track:0Sgk9iiFGgjVxJfXv2L3iF"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-11"
+        },
+        {
+          "track": {
+            "trackName": "Zoom!",
+            "artistName": "1nonly",
+            "albumName": "Zoom!",
+            "trackUri": "spotify:track:1Vv93qCC50ckZdeXh7Etln"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-11-11"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Cuppckke",
+      "lastModifiedDate": "2023-05-02",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Elephant",
+            "artistName": "cupcakKe",
+            "albumName": "Elephant",
+            "trackUri": "spotify:track:2s1eBtPKbg1B0nYbcwEucx"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Spider-Man Dick",
+            "artistName": "cupcakKe",
+            "albumName": "Audacious",
+            "trackUri": "spotify:track:6iMPX4WDqSLJ0Bgr1omwaS"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Foreva (feat. T.I.)",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Crack Baby",
+            "trackUri": "spotify:track:23nOXuK95DPOiO62Ixgzza"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-02"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Bastille",
+      "lastModifiedDate": "2023-04-24",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Pompeii",
+            "artistName": "Bastille",
+            "albumName": "Bad Blood",
+            "trackUri": "spotify:track:6fNhZRFEkBfgW39W3wKARJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Delli boe",
+      "lastModifiedDate": "2023-04-24",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "TMS",
+            "artistName": "Delli Boe",
+            "albumName": "Phase Won",
+            "trackUri": "spotify:track:7FaSiNGF3jY2cLM1lHJIWi"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Trap",
+      "lastModifiedDate": "2024-01-04",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "No Regrets (feat. Kenny Muney)",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Slave (Deluxe)",
+            "trackUri": "spotify:track:22iDsC1ErEwDxyGDWzdkgJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "Love For The Streets",
+            "artistName": "Young Dolph",
+            "albumName": "Paper Route Frank",
+            "trackUri": "spotify:track:7k5lDslyLbcykzUOPGEdKR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "Blind Fold",
+            "artistName": "Young Dolph",
+            "albumName": "Paper Route Frank",
+            "trackUri": "spotify:track:5JjsZMSP8vYWoqyyitWQ0O"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "Meech",
+            "artistName": "Young Dolph",
+            "albumName": "Gelato",
+            "trackUri": "spotify:track:4NoqvSeTSVWO3vXG5IpdFw"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "RNB (feat. Megan Thee Stallion)",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Slave",
+            "trackUri": "spotify:track:0hng8bySwA3wbhPNeSg7Mo"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "Get Away",
+            "artistName": "Young Dolph",
+            "albumName": "Get Away",
+            "trackUri": "spotify:track:65nmqAEqW7CJIkXOIkxyg8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-23"
+        },
+        {
+          "track": {
+            "trackName": "Hall of Fame",
+            "artistName": "Young Dolph",
+            "albumName": "Hall of Fame",
+            "trackUri": "spotify:track:0ehikRZdaCWkqg5gd8ilMJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        },
+        {
+          "track": {
+            "trackName": "SLUT ME OUT",
+            "artistName": "NLE Choppa",
+            "albumName": "SLUT ME OUT",
+            "trackUri": "spotify:track:5BmB3OaQyYXCqRyN8iR2Yi"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Hello",
+            "artistName": "Tay Money",
+            "albumName": "Hello",
+            "trackUri": "spotify:track:2Ib5LOrfWLHrME2dYtMDxp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "How TF (with SleazyWorld Go)",
+            "artistName": "Big Boss Vette",
+            "albumName": "How TF",
+            "trackUri": "spotify:track:3iBv2gYJk2SJJbuEGnvlLm"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Make Em Mad",
+            "artistName": "Big Boss Vette",
+            "albumName": "Make 'Em Mad",
+            "trackUri": "spotify:track:60V3vL24lfTJFeHZtSuItk"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "No Fakin",
+            "artistName": "Big Boss Vette",
+            "albumName": "No Fakin",
+            "trackUri": "spotify:track:084M7VXzn439MJjLy98LaY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Wat U Need",
+            "artistName": "E Chapo",
+            "albumName": "Wat U Need",
+            "trackUri": "spotify:track:3IiE3DEdKaXLTtlSUPFhUn"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "3AM Freestyle",
+            "artistName": "Big Boss Vette",
+            "albumName": "3AM Freestyle",
+            "trackUri": "spotify:track:2zSeJjqIBEE7E88H0qifjv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-26"
+        },
+        {
+          "track": {
+            "trackName": "Left Cheek, Right Cheek (feat. YNW Melly)",
+            "artistName": "Tay Money",
+            "albumName": "Hurricane Tay",
+            "trackUri": "spotify:track:01386xKk5oFmrrbKNNKNsg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-27"
+        },
+        {
+          "track": {
+            "trackName": "Large Amounts",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Slave (Deluxe)",
+            "trackUri": "spotify:track:4P1WDz7JvsXey2gWSIT5pC"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-01"
+        },
+        {
+          "track": {
+            "trackName": "Preach",
+            "artistName": "Young Dolph",
+            "albumName": "High Class Street Music 4: American Gangster",
+            "trackUri": "spotify:track:4tJsac9Bl2F0C30XcD6SnY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-01"
+        },
+        {
+          "track": {
+            "trackName": "Until It Rot",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Slave",
+            "trackUri": "spotify:track:0LhYf2L5svsIPcwx1XO0MX"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-01"
+        },
+        {
+          "track": {
+            "trackName": "Penguins",
+            "artistName": "Young Dolph",
+            "albumName": "Dum and Dummer 2",
+            "trackUri": "spotify:track:26v2Gf4Af7Fav0jTQluetL"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-02"
+        },
+        {
+          "track": {
+            "trackName": "Foreva (feat. T.I.)",
+            "artistName": "Young Dolph",
+            "albumName": "Rich Crack Baby",
+            "trackUri": "spotify:track:23nOXuK95DPOiO62Ixgzza"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-02"
+        },
+        {
+          "track": {
+            "trackName": "Trappers",
+            "artistName": "Young Dolph",
+            "albumName": "16",
+            "trackUri": "spotify:track:5LY2L5grYTuGkF5TlxISgm"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-09"
+        },
+        {
+          "track": {
+            "trackName": "South Memphis Rugrats (feat. PaperRoute Woo) - Remix",
+            "artistName": "Paper Route EMPIRE",
+            "albumName": "PAPER ROUTE iLLUMINATi",
+            "trackUri": "spotify:track:52smbKgq69kxydtKFm8Yau"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2024-01-04"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Kenyan pop",
+      "lastModifiedDate": "2023-04-22",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "2050 (feat. Chiwawa & Maleek)",
+            "artistName": "Abbas Doobeez",
+            "albumName": "Angabanga",
+            "trackUri": "spotify:track:4luEFUpb4tkOg1njOlyOrR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-22"
+        },
+        {
+          "track": {
+            "trackName": "Deadly",
+            "artistName": "Nameless",
+            "albumName": "On Fire",
+            "trackUri": "spotify:track:3tvsIHGahMTdOKaZTGe7Iz"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-22"
+        },
+        {
+          "track": {
+            "trackName": "Sitishiki",
+            "artistName": "Wahu",
+            "albumName": "Wahu Classics",
+            "trackUri": "spotify:track:2TkIowyPb1nhpZ5J73DGan"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-22"
+        },
+        {
+          "track": {
+            "trackName": "Tesso",
+            "artistName": "Tattuu",
+            "albumName": "Ogopa 3",
+            "trackUri": "spotify:track:02kMeZ6AJGI2khpvpAAsAj"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-22"
+        },
+        {
+          "track": {
+            "trackName": "Talk To You",
+            "artistName": "Patonee",
+            "albumName": "Ogopa 3",
+            "trackUri": "spotify:track:5OIAPpyhBV2ouxnTDda0fx"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-22"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Britt Nicole",
+      "lastModifiedDate": "2023-04-16",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Holiday - MyKidBrother Remix",
+            "artistName": "Britt Nicole",
+            "albumName": "THE REMIXES",
+            "trackUri": "spotify:track:3D10edWpi56lsl1NLOeu0S"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-16"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Swifter",
+      "lastModifiedDate": "2023-06-04",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Bejeweled",
+            "artistName": "Taylor Swift",
+            "albumName": "Midnights",
+            "trackUri": "spotify:track:3qoftcUZaUOncvIYjFSPdE"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-10"
+        },
+        {
+          "track": {
+            "trackName": "Daylight",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:1fzAuUVbzlhZ1lJAx9PtY6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-27"
+        },
+        {
+          "track": {
+            "trackName": "This Is Why We Can't Have Nice Things",
+            "artistName": "Taylor Swift",
+            "albumName": "reputation",
+            "trackUri": "spotify:track:07NxDD1iKCHbAldceD7QLP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-07"
+        },
+        {
+          "track": {
+            "trackName": "Dress",
+            "artistName": "Taylor Swift",
+            "albumName": "reputation",
+            "trackUri": "spotify:track:6oVxXO5oQ4pTpO8RSnkzvv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-07"
+        },
+        {
+          "track": {
+            "trackName": "I Forgot That You Existed",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:43rA71bccXFGD4C8GOpIlN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-21"
+        },
+        {
+          "track": {
+            "trackName": "Cornelia Street",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:12M5uqx0ZuwkpLp5rJim1a"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-04"
+        },
+        {
+          "track": {
+            "trackName": "London Boy",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:1LLXZFeAHK9R4xUramtUKw"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-04"
+        },
+        {
+          "track": {
+            "trackName": "ME! (feat. Brendon Urie of Panic! At The Disco)",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:2Rk4JlNc2TPmZe2af99d45"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-04"
+        },
+        {
+          "track": {
+            "trackName": "You Need To Calm Down",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:6RRNNciQGZEXnqk8SQ9yv5"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-04"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Capital kings",
+      "lastModifiedDate": "2023-04-08",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Ooh Ahh (feat. John Reuben)",
+            "artistName": "Capital Kings",
+            "albumName": "Gotee Records: Twenty Years Brand New",
+            "trackUri": "spotify:track:1BFAee4GFPx6Y8KXUJRGgj"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "Rip It Up (feat. Aaron Cole)",
+            "artistName": "Capital Kings",
+            "albumName": "Rip It Up (feat. Aaron Cole)",
+            "trackUri": "spotify:track:7FPyUdaMOeDWHgBjUMIDcf"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "Northern Sky (feat. Kb)",
+            "artistName": "Capital Kings",
+            "albumName": "II",
+            "trackUri": "spotify:track:6QQrGuhSOVW2eyZeFqLBFy"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "In the Wild",
+            "artistName": "Capital Kings",
+            "albumName": "II",
+            "trackUri": "spotify:track:68IVzNFTEKTuxI3IsLIezp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "Live for the Drop",
+            "artistName": "Capital Kings",
+            "albumName": "II",
+            "trackUri": "spotify:track:7q2dDfZclNUN6F3yYMJ5NP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "You'll Never Be Alone",
+            "artistName": "Capital Kings",
+            "albumName": "Capital Kings",
+            "trackUri": "spotify:track:0x1ObzH0QYbdy7w2jgNn0t"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        },
+        {
+          "track": {
+            "trackName": "I Can't Quit (feat. Reconcile)",
+            "artistName": "Capital Kings",
+            "albumName": "I Can't Quit (feat. Reconcile)",
+            "trackUri": "spotify:track:4dj6eOS8xJjRAiVO4ja6uv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-08"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Walker",
+      "lastModifiedDate": "2023-05-13",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Unity (Acoustic)",
+            "artistName": "SAPPHIRE",
+            "albumName": "Unity (Acoustic)",
+            "trackUri": "spotify:track:7ivpapC70hviRENXa4TYft"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-05"
+        },
+        {
+          "track": {
+            "trackName": "Numa Numa 2 (feat. Marley Waters)",
+            "artistName": "Dan Balan",
+            "albumName": "Numa Numa 2 (feat. Marley Waters)",
+            "trackUri": "spotify:track:1KOkM1bRb0oWBL5Vr85qit"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-05"
+        },
+        {
+          "track": {
+            "trackName": "Say My Name",
+            "artistName": "David Guetta",
+            "albumName": "7",
+            "trackUri": "spotify:track:0YammaEkYSeo9vQYZ1OwS6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-05"
+        },
+        {
+          "track": {
+            "trackName": "Alone",
+            "artistName": "Marshmello",
+            "albumName": "Alone",
+            "trackUri": "spotify:track:3MEYFivt6bilQ9q9mFWZ4g"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-05"
+        },
+        {
+          "track": {
+            "trackName": "REMEDY",
+            "artistName": "Alesso",
+            "albumName": "REMEDY",
+            "trackUri": "spotify:track:6jreFSOTUAViWjKyzOC4Kg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-05"
+        },
+        {
+          "track": {
+            "trackName": "Next To Me (feat. Tina Stachowiak)",
+            "artistName": "Axel Johansson",
+            "albumName": "Next To Me (feat. Tina Stachowiak)",
+            "trackUri": "spotify:track:0jvqmWRCyv7xnxqrtinbHJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-06"
+        },
+        {
+          "track": {
+            "trackName": "Calma - Alan Walker Remix",
+            "artistName": "Pedro Capó",
+            "albumName": "Calma",
+            "trackUri": "spotify:track:1aSarrHE1TK9vSmyozuo4K"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-06"
+        },
+        {
+          "track": {
+            "trackName": "Something Just Like This",
+            "artistName": "Anthony Keyrouz",
+            "albumName": "Something Just Like This",
+            "trackUri": "spotify:track:0ScBDFXSiljfxLD8JzaGu9"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-06"
+        },
+        {
+          "track": {
+            "trackName": "Forever Young",
+            "artistName": "John De Sohn",
+            "albumName": "Made For You",
+            "trackUri": "spotify:track:0343bYQtSfznf6v90jRLRK"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-15"
+        },
+        {
+          "track": {
+            "trackName": "Avem (The Aviation Theme)",
+            "artistName": "Alan Walker",
+            "albumName": "Avem (The Aviation Theme)",
+            "trackUri": "spotify:track:0NBD4g9Zwy1rMAMWBYS6Ju"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Hero",
+            "artistName": "Alan Walker",
+            "albumName": "Hero (Restrung)",
+            "trackUri": "spotify:track:5Y9NNTZSYWXjNYS323O8co"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-13"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Musicals",
+      "lastModifiedDate": "2023-08-01",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "The Worst Pies in London",
+            "artistName": "Helena Bonham Carter",
+            "albumName": "Sweeney Todd, The Demon Barber of Fleet Street, The Motion Picture Soundtrack",
+            "trackUri": "spotify:track:1Qg27064zgcyaB78AgwZ4i"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-03-19"
+        },
+        {
+          "track": {
+            "trackName": "SOS - From 'Mamma Mia!' Original Motion Picture Soundtrack",
+            "artistName": "Pierce Brosnan",
+            "albumName": "Mamma Mia! The Movie Soundtrack",
+            "trackUri": "spotify:track:0iKKJw8TskTORSHOhs7y4Q"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-03-19"
+        },
+        {
+          "track": {
+            "trackName": "We're All In This Together",
+            "artistName": "High School Musical Cast",
+            "albumName": "High School Musical",
+            "trackUri": "spotify:track:0cqNGWvuukhCiKvEX7utys"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        },
+        {
+          "track": {
+            "trackName": "Everyday",
+            "artistName": "Troy",
+            "albumName": "High School Musical 2 Original Soundtrack",
+            "trackUri": "spotify:track:4YMOFZFfDxiCd9p1q8RF0v"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        },
+        {
+          "track": {
+            "trackName": "You Are the Music in Me",
+            "artistName": "Sharpay Evans",
+            "albumName": "High School Musical 2 Original Soundtrack",
+            "trackUri": "spotify:track:7LH0i29aVK352G4BsTQQdh"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        },
+        {
+          "track": {
+            "trackName": "I Want It All",
+            "artistName": "High School Musical Cast",
+            "albumName": "High School Musical 3: Senior Year",
+            "trackUri": "spotify:track:1WbEXGHjKtatYlIG84XusQ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        },
+        {
+          "track": {
+            "trackName": "Work This Out",
+            "artistName": "High School Musical Cast",
+            "albumName": "High School Musical 2 Original Soundtrack",
+            "trackUri": "spotify:track:5NWvMVbCMyrbnnGy3pTYUB"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        },
+        {
+          "track": {
+            "trackName": "You Are the Music in Me",
+            "artistName": "Troy",
+            "albumName": "High School Musical 2 Original Soundtrack",
+            "trackUri": "spotify:track:6J56LY7Gbht6At3hv8HA5E"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-08-01"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    {
+      "name": "Favs",
+      "lastModifiedDate": "2025-03-09",
+      "collaborators": [
+      ],
+      "items": [
+        {
+          "track": {
+            "trackName": "Fake A Smile",
+            "artistName": "Alan Walker",
+            "albumName": "Fake A Smile",
+            "trackUri": "spotify:track:6rAGFY9D3ah6Lb7fUgbNNH"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2022-12-16"
+        },
+        {
+          "track": {
+            "trackName": "Snatched (with Flo Milli & Saucy Santana) - Remix",
+            "artistName": "Big Boss Vette",
+            "albumName": "Snatched",
+            "trackUri": "spotify:track:214gn7n7rA6KbRIYpznXJT"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2022-12-20"
+        },
+        {
+          "track": {
+            "trackName": "Temperature",
+            "artistName": "Sean Paul",
+            "albumName": "The Trinity",
+            "trackUri": "spotify:track:0k2GOhqsrxDTAbFFSdNJjT"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-01-27"
+        },
+        {
+          "track": {
+            "trackName": "Lullaby",
+            "artistName": "R3HAB",
+            "albumName": "The Wave",
+            "trackUri": "spotify:track:1U3SFEPvIhSsKMzyMKvxET"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Cartoons",
+            "artistName": "cupcakKe",
+            "albumName": "Ephorize",
+            "trackUri": "spotify:track:6NpT0bN5yaVZxMgaLPXaeV"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Spider-Man Dick",
+            "artistName": "cupcakKe",
+            "albumName": "Audacious",
+            "trackUri": "spotify:track:6iMPX4WDqSLJ0Bgr1omwaS"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Huhhhhh",
+            "artistName": "cupcakKe",
+            "albumName": "Huhhhhh",
+            "trackUri": "spotify:track:79s5XtSbAvGzKQna2tgoaN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Good PusS (feat. cupcakKe) - Remix",
+            "artistName": "Cobrah",
+            "albumName": "Good PusS (feat. cupcakKe)",
+            "trackUri": "spotify:track:0jiThGoZ1qdJrImd4U6XE5"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Budget",
+            "artistName": "cupcakKe",
+            "albumName": "Audacious",
+            "trackUri": "spotify:track:5c2WAYJ0mIVwzySr0HhiS8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Wolves",
+            "artistName": "Selena Gomez",
+            "albumName": "Wolves",
+            "trackUri": "spotify:track:0tBbt8CrmxbjRP0pueQkyU"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "No New Friends (feat. Sia, Diplo, and Labrinth)",
+            "artistName": "Sia",
+            "albumName": "LABRINTH, SIA & DIPLO PRESENT... LSD",
+            "trackUri": "spotify:track:6Dma0t0hOe6Bd6u5YRKF3n"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Alive",
+            "artistName": "TELL YOUR STORY music by Ikson™",
+            "albumName": "Alive",
+            "trackUri": "spotify:track:19XAxRvRwFpV8DmK9ue9Ko"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Bejeweled",
+            "artistName": "Taylor Swift",
+            "albumName": "Midnights",
+            "trackUri": "spotify:track:3qoftcUZaUOncvIYjFSPdE"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Avem (The Aviation Theme)",
+            "artistName": "Alan Walker",
+            "albumName": "Avem (The Aviation Theme)",
+            "trackUri": "spotify:track:0NBD4g9Zwy1rMAMWBYS6Ju"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Roses",
+            "artistName": "The Chainsmokers",
+            "albumName": "Roses",
+            "trackUri": "spotify:track:3vv9phIu6Y1vX3jcqaGz5Z"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Black Beatles",
+            "artistName": "Rae Sremmurd",
+            "albumName": "SremmLife 2",
+            "trackUri": "spotify:track:6fujklziTHa8uoM5OQSfIo"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Turn Down for What",
+            "artistName": "DJ Snake",
+            "albumName": "Turn Down for What",
+            "trackUri": "spotify:track:67awxiNHNyjMXhVgsHuIrs"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Pompeii",
+            "artistName": "Bastille",
+            "albumName": "Bad Blood",
+            "trackUri": "spotify:track:6fNhZRFEkBfgW39W3wKARJ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Burn",
+            "artistName": "Ellie Goulding",
+            "albumName": "Halcyon Days",
+            "trackUri": "spotify:track:0xMd5bcWTbyXS7wPrBtZA6"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "On Top Of The World",
+            "artistName": "Imagine Dragons",
+            "albumName": "Night Visions",
+            "trackUri": "spotify:track:6KuHjfXHkfnIjdmcIvt9r0"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Hey, Mickey!",
+            "artistName": "Baby Tate",
+            "albumName": "Hey, Mickey!",
+            "trackUri": "spotify:track:3RKjTYlQrtLXCq5ncswBPp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Hey, Mickey! (Sped Up)",
+            "artistName": "Baby Tate",
+            "albumName": "Hey, Mickey! - Full Pack",
+            "trackUri": "spotify:track:3dvON4cVzZUNtszhFAAzCP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Bird Walk - Main",
+            "artistName": "Soulja Boy",
+            "albumName": "iSouljaBoyTellem",
+            "trackUri": "spotify:track:5tPab9ITAFIgaKc4JLuqkB"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Hello",
+            "artistName": "Tay Money",
+            "albumName": "Hello",
+            "trackUri": "spotify:track:2Ib5LOrfWLHrME2dYtMDxp"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "My Humps",
+            "artistName": "Black Eyed Peas",
+            "albumName": "Monkey Business",
+            "trackUri": "spotify:track:19JdbdEwQI7bCxefMokZO8"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Bussin",
+            "artistName": "Tay Money",
+            "albumName": "Hurricane Tay",
+            "trackUri": "spotify:track:2OBot5OpoT4deri6VkYCyW"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "My Type (feat. City Girls & Jhené Aiko) - Remix",
+            "artistName": "Saweetie",
+            "albumName": "My Type (feat. City Girls & Jhené Aiko)",
+            "trackUri": "spotify:track:5LTdRSQOg63EazLbKZbWn2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Just Wanna Rock",
+            "artistName": "Lil Uzi Vert",
+            "albumName": "Just Wanna Rock",
+            "trackUri": "spotify:track:4FyesJzVpA39hbYvcseO2d"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Shabooya",
+            "artistName": "Hitkidd",
+            "albumName": "Shabooya",
+            "trackUri": "spotify:track:6PphODv2LB2b9BWK9lhWuY"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Spin Back x Collide - Remix",
+            "artistName": "Xanemusic",
+            "albumName": "TikTok Viral Songs 2023 (Remix)",
+            "trackUri": "spotify:track:4w3QJjdLxAwMMrV1eLZ48k"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "HDBG Shemix",
+            "artistName": "cupcakKe",
+            "albumName": "HDBG Shemix",
+            "trackUri": "spotify:track:2A59foYLjX4iUuvtncE8BZ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-03"
+        },
+        {
+          "track": {
+            "trackName": "Who's Next?",
+            "artistName": "Delli Boe",
+            "albumName": "Who's Next?",
+            "trackUri": "spotify:track:6XkvcEvkFrO07VMJoe6fIg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        },
+        {
+          "track": {
+            "trackName": "REMEDY",
+            "artistName": "Alesso",
+            "albumName": "REMEDY",
+            "trackUri": "spotify:track:6jreFSOTUAViWjKyzOC4Kg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        },
+        {
+          "track": {
+            "trackName": "HDBG Shemix",
+            "artistName": "cupcakKe",
+            "albumName": "HDBG Shemix",
+            "trackUri": "spotify:track:2A59foYLjX4iUuvtncE8BZ"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-24"
+        },
+        {
+          "track": {
+            "trackName": "Take Yo Man",
+            "artistName": "Queen Key",
+            "albumName": "Take Yo Man",
+            "trackUri": "spotify:track:4sau8AvlHyvnAMIpcl02KC"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Pockets Bigger",
+            "artistName": "Flo Milli",
+            "albumName": "Ho, why is you here ?",
+            "trackUri": "spotify:track:6qwlA0caBeRjIlaqnucLrC"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Is It Just Me? (feat. Charlie Puth)",
+            "artistName": "Sasha Alex Sloan",
+            "albumName": "Is It Just Me? (feat. Charlie Puth)",
+            "trackUri": "spotify:track:5tqNWWiySiABLrGAvSWsO5"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Sneaky Link Shemix",
+            "artistName": "Kayla Nicole",
+            "albumName": "Sneaky Link Shemix",
+            "trackUri": "spotify:track:2tc16SiowJOcfHRHBwH9F1"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Roaring 20s",
+            "artistName": "Flo Milli",
+            "albumName": "Roaring 20s",
+            "trackUri": "spotify:track:5N4oNpf3YH76vNhXKc5usy"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "In The Party",
+            "artistName": "Flo Milli",
+            "albumName": "Ho, why is you here ?",
+            "trackUri": "spotify:track:52BJrldggFQyTiW8XrILhO"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Hood Bitch",
+            "artistName": "Fam0us.Twinsss",
+            "albumName": "Hood Bitch",
+            "trackUri": "spotify:track:1QncxlVV6UqA10Dh7pCcj9"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "WHOLE LOTTA MONEY (feat. Nicki Minaj) - Remix",
+            "artistName": "BIA",
+            "albumName": "WHOLE LOTTA MONEY (feat. Nicki Minaj)",
+            "trackUri": "spotify:track:67G6iaOw8DZqp1z8STR89R"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Whip It",
+            "artistName": "BIA",
+            "albumName": "Whip It",
+            "trackUri": "spotify:track:1JWGPqQK0xxoiYG24S5Eo2"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "BESITO (feat. G Herbo)",
+            "artistName": "BIA",
+            "albumName": "FOR CERTAIN",
+            "trackUri": "spotify:track:1JTJws1FmfNRrF90bns0TT"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "Bamba (feat. Aitch & BIA)",
+            "artistName": "Luciano",
+            "albumName": "Bamba (feat. Aitch & BIA)",
+            "trackUri": "spotify:track:7nFJSfGvvV0WjatTZN6QYi"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "BIA BIA (feat. Lil Jon)",
+            "artistName": "BIA",
+            "albumName": "FOR CERTAIN",
+            "trackUri": "spotify:track:23xteU6IlMeNxJ2sYcjHlR"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-25"
+        },
+        {
+          "track": {
+            "trackName": "3AM Freestyle",
+            "artistName": "Big Boss Vette",
+            "albumName": "3AM Freestyle",
+            "trackUri": "spotify:track:2zSeJjqIBEE7E88H0qifjv"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-26"
+        },
+        {
+          "track": {
+            "trackName": "Left Cheek, Right Cheek (feat. YNW Melly)",
+            "artistName": "Tay Money",
+            "albumName": "Hurricane Tay",
+            "trackUri": "spotify:track:01386xKk5oFmrrbKNNKNsg"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-27"
+        },
+        {
+          "track": {
+            "trackName": "Sike (feat. Queendom Come)",
+            "artistName": "Armani Caesar",
+            "albumName": "THE LIZ 2",
+            "trackUri": "spotify:track:0yfBE11LMkFcyfEEjG0gQB"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        },
+        {
+          "track": {
+            "trackName": "I Am (feat. Flo Milli)",
+            "artistName": "Baby Tate",
+            "albumName": "After The Rain",
+            "trackUri": "spotify:track:4E7ZbuJH3NddjnMWLstkRq"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-28"
+        },
+        {
+          "track": {
+            "trackName": "Stressed Out",
+            "artistName": "Twenty One Pilots",
+            "albumName": "Blurryface",
+            "trackUri": "spotify:track:3CRDbSIZ4r5MsZ0YwxuEkn"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-04-29"
+        },
+        {
+          "track": {
+            "trackName": "To Be Young (feat. Doja Cat)",
+            "artistName": "Anne-Marie",
+            "albumName": "To Be Young (feat. Doja Cat)",
+            "trackUri": "spotify:track:4YAg8h8WliHZlW5wuv8Jpk"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-06"
+        },
+        {
+          "track": {
+            "trackName": "Alone (with Nicki Minaj)",
+            "artistName": "Kim Petras",
+            "albumName": "Alone",
+            "trackUri": "spotify:track:7kOletJ0Q5H4MWe7cfeZXP"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-20"
+        },
+        {
+          "track": {
+            "trackName": "I Forgot That You Existed",
+            "artistName": "Taylor Swift",
+            "albumName": "Lover",
+            "trackUri": "spotify:track:43rA71bccXFGD4C8GOpIlN"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-05-21"
+        },
+        {
+          "track": {
+            "trackName": "Trance - Sped Up Outro",
+            "artistName": "noturgf",
+            "albumName": "Trance",
+            "trackUri": "spotify:track:08ehbdkgGjgg3s1qRE89AK"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2023-06-04"
+        },
+        {
+          "track": {
+            "trackName": "Daylight",
+            "artistName": "David Kushner",
+            "albumName": "Daylight",
+            "trackUri": "spotify:track:1odExI7RdWc4BT515LTAwj"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-14"
+        },
+        {
+          "track": {
+            "trackName": "MONTAGEM VOIS - Sped Up",
+            "artistName": "fatit",
+            "albumName": "MONTAGEM VOIS",
+            "trackUri": "spotify:track:4gXhZv8yamu09fxil9Ft9R"
+          },
+          "episode": null,
+          "audiobook": null,
+          "localTrack": null,
+          "addedDate": "2025-01-31"
+        }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    }
+  ]
+}
